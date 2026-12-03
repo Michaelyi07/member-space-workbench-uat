@@ -25,3 +25,4 @@ ghp/
 !screenshots/*.png
 tests/ghp/
 evidence/submit_*.py
+solution_text.txt
