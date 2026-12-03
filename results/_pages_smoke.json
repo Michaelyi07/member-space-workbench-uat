@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-03T07:59:52.858Z",
+  "browser": "Pages-smoke",
+  "engine": "chromium",
+  "base": "https://michaelyi07.github.io/member-space-workbench-uat",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.8059.12 Safari/537.36",
+  "consoleErrors": [],
+  "pages": [
+    {
+      "page": "登录",
+      "path": "/login",
+      "browser": "Pages-smoke",
+      "engine": "chromium",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「登录」可见，无横向溢出 (1440<=1440)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "原生鼠标拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt；下载触发成功（Blob+anchor，__uatDownloadDone=true）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "generatedAt": "2026-12-03T10:08:14.506Z",
+  "browser": "Firefox 160.0.1",
+  "engine": "firefox",
+  "base": "https://michaelyi07.github.io/member-space-workbench-uat",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+  "runner": "selenium-webdriver + geckodriver (official Firefox binary)",
+  "pages": [
+    {
+      "page": "登录",
+      "path": "/login",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「登录」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292406881.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "会员列表",
+      "path": "/members",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「会员列表」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292413949.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "会员 360",
+      "path": "/member-360",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「会员 360」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292419988.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "SOP 执行页",
+      "path": "/sop-exec",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「SOP 执行页」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292426869.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "商机看板",
+      "path": "/opportunity-kanban",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「商机看板」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292432672.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "招商漏斗",
+      "path": "/bd-funnel",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「招商漏斗」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292438434.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "报价单",
+      "path": "/quotation",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「报价单」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292444134.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "房态",
+      "path": "/room-status",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「房态」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292449934.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "驾驶舱",
+      "path": "/dashboard",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「驾驶舱」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292455764.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "知识问答",
+      "path": "/knowledge-qa",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「知识问答」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292462614.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "复核队列",
+      "path": "/review-queue",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「复核队列」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292468280.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "设置",
+      "path": "/settings",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「设置」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292473980.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "消息中心",
+      "path": "/messages",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「消息中心」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292479694.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "任务中心",
+      "path": "/tasks",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「任务中心」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292485429.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "资源库",
+      "path": "/resources",
+      "browser": "Firefox 160.0.1",
+      "engine": "firefox",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「资源库」可见，无横向溢出 (1349<=1366)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-up-1796292491196.txt；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    }
+  ]
+}
