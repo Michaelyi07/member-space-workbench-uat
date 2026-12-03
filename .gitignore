@@ -24,3 +24,4 @@ ghp/
 !docs/img/*.png
 !screenshots/*.png
 tests/ghp/
+evidence/submit_*.py

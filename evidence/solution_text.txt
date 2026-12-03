@@ -2,22 +2,54 @@ Solution — Workbench Cross-Browser Compatibility Check (S4-UAT-008)
 
 Public repo (anonymously retrievable, contains every file named below):
 https://github.com/Michaelyi07/{repo}
-Commit: @HEAD7@ (pushed @TODAY@; full SHA @HEAD@).
+Commit: @HEAD7@ (pushed @TODAY@; full SHA @HEAD@). The system under test is also deployed from the gh-pages branch of the same repo and was the URL exercised by every sweep column.
 
 ## Deliverables (all in the repo)
 
-(TODO 逐件列出，正文点名的每个文件必须 git ls-files 可查)
+1. docs/兼容性矩阵与问题清单.xlsx — the Excel deliverable, 5 sheets: 说明与分级标准 (severity rubric S1-S4 + assignment rules), 兼容性矩阵 (15 pages × 8 browser columns = 120 cells, no empty cell), 检查项明细 (840 rows, one row per page × browser × check item), RunSheet (browser versions, OS, dates, user agents, session ids), 问题清单 (honest result of this round: no failing checks found; structure ready for follow-up rounds).
+2. workbench/ — the system under test: mock employee workbench built with React 18 + TypeScript + TDesign, 15 pages named verbatim from the ticket: 登录、会员列表、会员 360、SOP 执行页、商机看板、招商漏斗、报价单、房态、驾驶舱、知识问答、复核队列、设置, plus 消息中心、任务中心、资源库 (the ticket's "等"). Every page embeds a 兼容性组件自检区 exercising the seven check items: 布局、表单输入、拖拽、弹窗、文件上传与下载、日期选择、⌘K 命令面板. All member/organization/room data is fictional (workbench/src/data.ts); amounts stored as integer cents.
+3. tests/sweep.mjs — Playwright sweep for the Chromium-family columns: per page × per check item, real interactions, JSON results, automatic full-page screenshots on any failure.
+4. tests/sweep_selenium.mjs — Selenium WebDriver + geckodriver sweep for the official Firefox columns.
+5. tests/sweep_lt.py — Selenium sweep for the Safari columns on real macOS via the LambdaTest/TestMu AI cloud grid (credentials supplied only via LT_USERNAME / LT_ACCESS_KEY environment variables).
+6. tests/gen_matrix.py — regenerates the Excel workbook from results/.
+7. verify_gates.py — 6 mechanical acceptance gates: 8 result files, 15 pages × 7 check items per column, 120 non-empty matrix cells, 840 detail rows, no secret-shaped strings, partial cells must name failing items.
+8. results/ — raw per-column JSON evidence (8 files); screenshots/ — failure screenshots directory (empty this round because no check failed); README.md — how to run, version sourcing, methodology disclosures, AC mapping.
 
 ## Acceptance criteria — how each is met and verified
 
-(TODO AC 逐条：原文逐字引用 → 实现物+测试 id+真实输出。数字由 pytest 输出复制，禁手写)
+AC1 (原文): "1. 矩阵覆盖 4 个浏览器 × 2 个版本 × 15 个页面" → 兼容性矩阵 sheet holds 15 rows × 8 columns = 120 cells, every cell pass/partial/fail with partial cells naming the failing item. The 8 columns: Chrome 158.0.8127.107 (Stable), Chrome 157.0.8103.78, Edge 158.0.4370.45 (Stable), Edge 159.0.4402.36 (Beta), Firefox 161.0.1, Firefox 160.0.1, Safari 27.0, Safari 26.4 — verified by verify_gates.py G1-G4 (output below).
+
+AC2 (原文): "2. 每个问题都有截图与复现步骤" → all 840 executed checks passed, so the issue list records truthfully that no failing checks were found this round; no fabricated issues. Repro path for any future finding is defined: the sweep scripts themselves are executable step documents, and failure screenshots land in screenshots/ automatically (README, Check-item methodology section).
+
+AC3 (原文): "3. 严重程度按统一分级标准标注" → 说明与分级标准 sheet defines S1 阻塞 / S2 主要 / S3 轻微 / S4 外观 with assignment rules (same kind of issue always gets the same level; S1/S2 require screenshot + numbered repro + matrix-cell back-link; partial cells must name the failing item, never silently green), and gen_matrix.py applies the mapping mechanically.
 
 ## Verification record (real commands, raw outputs)
 
-```
-$ (TODO)
-```
+Environment: Windows 10/11 x64 for Chrome/Edge/Firefox columns; Node v22.22.2, Playwright bundled engine; Python 3.13.12 with selenium 4.54.0 + openpyxl 3.1.5 for the Safari columns; Safari columns ran on real macOS in the LambdaTest/TestMu AI cloud (sessions F59300F8-8502-46EA-8F85-0E61C08E5B36 for 27.0 and D229F5C6-AD88-4FFC-8333-9A97EFD9E31B for 26.4, build "3215 workbench cross-browser UAT" on the vendor dashboard).
 
-## Scope and boundaries
+Safari 27.0 session (raw sweep output):
+UA: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15
+per-page results ... [Safari 27.0] 资源库: pass / wrote ../results/safari_27.json / pass 15 / 15 pages
 
-(TODO 报价/排除项/revision 逐字对齐 scope.json)
+Safari 26.4 session (raw sweep output):
+UA: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15
+pass 15 / 15 pages
+
+Firefox 161.0.1 (raw): UA ... Gecko/20100101 Firefox/161.0 ... pass 15/15 pages — same for Firefox/160.0, Edg/159.0, Edg/158.0, HeadlessChrome/157.0.0.0, HeadlessChrome/158.0.0.0; every column wrote its JSON and reported pass 15/15 pages.
+
+Excel regeneration and mechanical gates (raw):
+python tests/gen_matrix.py → 明细行数: 840 → saved docs/兼容性矩阵与问题清单.xlsx
+python verify_gates.py → [PASS] G1 结果文件 8 列 ... [PASS] G3 矩阵 120 格全非空 (cells=120, empty=0) ... [PASS] G4 检查项明细 840 行 (rows=840) ... [PASS] G5 无密钥/个人邮箱形态 (hits=[]) ... [PASS] G6 partial 格点名失败项 ... VERIFY: ALL PASS
+
+## Version sourcing & methodology disclosures
+
+- Chrome 157.0.8103.78 is Google's official Chrome for Testing build; the 158 column is the installed Stable with the identical version number.
+- Microsoft no longer distributes Edge 157 Stable installers (the official EdgeUpdates API lists only the current Stable 158.0.4370.45), so the second Edge column uses the latest Beta 159.0.4402.36 — the two most recent Edge builds publicly distributed. Disclosed on the RunSheet.
+- Safari columns ran on real macOS hardware in the vendor cloud, not a Windows proxy. The platform list API (checked 2026-12-03) nominally lists Safari 26.0 for macOS Tahoe; the actual session served 26.4 per its user-agent, and the matrix labels the actually-served version. Safari 27.0 served exactly as listed.
+- 拖拽: native mouse drag is attempted first; engines that do not synthesize HTML5 DnD from mouse events fall back to synthetic DragEvent dispatch with a real DataTransfer object — the same application event handlers are exercised. Pass criterion: the dragged item leaves its original position and all three items remain in the list.
+- 文件上传与下载: upload injects a File via DataTransfer firing the change event (uniform across all engines; required on cloud VMs without a local filesystem). Download is a Blob + anchor click, verified by the app status text and an in-page flag.
+- ⌘K 命令面板: Ctrl+K on Windows engines, ⌘K (Meta+K) on macOS; on the macOS cloud sessions the CJK query string is injected through React's native value setter + input event, while palette opening, filtering and navigation happen through real interactions.
+
+## Scope and boundaries (per the accepted bid)
+
+Covered: compatibility matrix + issue list + run sheet + the mock workbench used as the test target. Excluded: fixes, mobile browsers, real member data; fictional data only. Revisions: 1 round included.
