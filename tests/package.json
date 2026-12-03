@@ -1,0 +1,10 @@
+{
+  "name": "workbench-uat-tests",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "geckodriver": "^8.0.0",
+    "playwright": "1.64.0-alpha-1790635538000",
+    "selenium-webdriver": "^4.51.0"
+  }
+}

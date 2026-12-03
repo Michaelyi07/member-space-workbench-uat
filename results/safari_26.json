@@ -1,0 +1,581 @@
+{
+  "generatedAt": "2026-12-03T09:58:08Z",
+  "browser": "Safari 26.4 (LambdaTest real macOS; platform list nominal 26.0)",
+  "engine": "safari-cloud",
+  "base": "https://michaelyi07.github.io/member-space-workbench-uat/",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+  "sessionId": "D229F5C6-AD88-4FFC-8333-9A97EFD9E31B",
+  "runner": "Selenium RemoteWebDriver over LambdaTest grid (real Safari on macOS)",
+  "pages": [
+    {
+      "page": "登录",
+      "path": "/login",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「登录」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "会员列表",
+      "path": "/members",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「会员列表」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "会员 360",
+      "path": "/member-360",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「会员 360」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "SOP 执行页",
+      "path": "/sop-exec",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「SOP 执行页」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "商机看板",
+      "path": "/opportunity-kanban",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「商机看板」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "招商漏斗",
+      "path": "/bd-funnel",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「招商漏斗」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "报价单",
+      "path": "/quotation",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「报价单」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "房态",
+      "path": "/room-status",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「房态」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "驾驶舱",
+      "path": "/dashboard",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「驾驶舱」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "知识问答",
+      "path": "/knowledge-qa",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「知识问答」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "复核队列",
+      "path": "/review-queue",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「复核队列」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "设置",
+      "path": "/settings",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「设置」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "消息中心",
+      "path": "/messages",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「消息中心」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "任务中心",
+      "path": "/tasks",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「任务中心」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    },
+    {
+      "page": "资源库",
+      "path": "/resources",
+      "browser": "Safari 26.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「资源库」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    }
+  ]
+}

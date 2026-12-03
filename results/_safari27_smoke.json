@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-03T09:28:44Z",
+  "browser": "Safari 27.0 (LambdaTest real macOS)",
+  "engine": "safari-cloud",
+  "base": "https://michaelyi07.github.io/member-space-workbench-uat/",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15",
+  "sessionId": "4F0365B7-E9B9-40E7-9CAF-6B93F8B073C9",
+  "runner": "Selenium RemoteWebDriver over LambdaTest grid (real Safari on macOS)",
+  "pages": [
+    {
+      "page": "登录",
+      "path": "/login",
+      "browser": "Safari 27.0",
+      "engine": "safari-cloud",
+      "status": "pass",
+      "checks": {
+        "布局": {
+          "status": "pass",
+          "detail": "标题「登录」可见，无横向溢出 (1920<=1920)"
+        },
+        "表单输入": {
+          "status": "pass",
+          "detail": "提交成功：测试条目甲 / 场地 / 跨浏览器冒烟（虚构）"
+        },
+        "拖拽": {
+          "status": "pass",
+          "detail": "HTML5 拖拽后顺序：待办二（可拖拽） → 待办三（可拖拽） → 待办一（可拖拽）"
+        },
+        "弹窗": {
+          "status": "pass",
+          "detail": "弹窗打开与确认正常"
+        },
+        "文件上传与下载": {
+          "status": "pass",
+          "detail": "上传：已选择：uat-upload-sample.txt（DataTransfer 注入）；下载触发成功（Blob+anchor）"
+        },
+        "日期选择": {
+          "status": "pass",
+          "detail": "选择日期：2026-11-30"
+        },
+        "⌘K 命令面板": {
+          "status": "pass",
+          "detail": "⌘K 打开并跳转至 #/dashboard"
+        }
+      },
+      "failedItems": []
+    }
+  ]
+}
